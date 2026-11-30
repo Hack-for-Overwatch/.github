@@ -6,7 +6,7 @@ Overwatch is a popular team-based multiplayer hero shooter developed by Blizzard
 
 ## 📥 Download Cheat For Overwatch
 
-[![DOWNLOAD OVERWATCH CHEAT](https://img.shields.io/badge/DOWNLOAD-OVERWATCH_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD OVERWATCH CHEAT](https://img.shields.io/badge/DOWNLOAD-OVERWATCH_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your Battle.net account credentials with third-party services.
 
